@@ -89,7 +89,7 @@ wheels = [
 
 [[package]]
 name = "crawlee"
-version = "1.11.3"
+version = "1.11.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "async-timeout" },
@@ -105,9 +105,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "yarl" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7d/26/2643b2b87992d5c8a92f5cdd01d31ae7b5ac3868e147abfa38c1d7a7d406/crawlee-1.11.3.tar.gz", hash = "sha256:fbb4d35163547ae53c42b25454fbbe898768d2c8e87a8f12f833cbf623ae4ff1", size = 411753, upload-time = "2026-11-23T11:02:52.48Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9b/cf/107f03aef10dac4bf540565614ec02a99198e2ad4fe2b8ce0bfb929b49d8/crawlee-1.11.5.tar.gz", hash = "sha256:ddc801a5d61f1edfffdef14c2d4fc0111f2d28c58c620d66acd48d53d98eea9a", size = 416167, upload-time = "2026-12-01T08:04:51.361Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bd/b9/4f9a25a64ed15f827e19b7d1d4e1f3233661cadbd952b2625037f4cceb44/crawlee-1.11.3-py3-none-any.whl", hash = "sha256:b3390bd01622f64e58a3b63ffc7d55abfe6a01f70ae0b91238571eb9dd4880dd", size = 476798, upload-time = "2026-11-23T11:02:51.095Z" },
+    { url = "https://files.pythonhosted.org/packages/cd/c5/2205c8174730e50233295645a23adab217f03eafaf7ffb6ea3f69a44055f/crawlee-1.11.5-py3-none-any.whl", hash = "sha256:3e8cf100c01eeccf1b49b3a3df6d9bab0e55873099458da424f595815b6f8cad", size = 480813, upload-time = "2026-12-01T08:04:49.218Z" },
 ]
 
 [package.optional-dependencies]
@@ -186,17 +186,18 @@ wheels = [
 
 [[package]]
 name = "impit"
-version = "0.15.3"
+version = "0.15.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/95/f5/b643de8955826d194890d7b5b8b80f8f549714a9bf631e251dfa8d8b46b5/impit-0.15.3.tar.gz", hash = "sha256:58da7ea821383b428f04a30ca5d35950760f0b2ea77f0e4455424969218ca7eb", size = 219977, upload-time = "2026-11-11T11:28:04.433Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cc/63/4e3e84e2713389dfbda4fcd26c20f141486097338b94b112b4587409c5cf/impit-0.15.4.tar.gz", hash = "sha256:dae6408dc1c1899b6a38ae929b08fb05721ace8e829c2a7ec9b0ddde68401188", size = 232702, upload-time = "2026-12-02T09:36:15.363Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/11/16/8e83125901034a43ea8315e4de71fbd8946af4b93728037849a2c29d7b8d/impit-0.15.3-cp313-cp313-macosx_10_12_x86_64.whl", hash = "sha256:86af95f999fc323d4136aaff1e75cab722a12bd40817ac2c3f749e94bbddbb9c", size = 5059736, upload-time = "2026-11-11T11:27:05.663Z" },
-    { url = "https://files.pythonhosted.org/packages/c4/c9/67ea9964fab132cf584ec2613f84f778a3079a82494f36fffacb046eb98d/impit-0.15.3-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:61b6fe329bdba557e15109b904e7326bf58361fea687d4589d2caffcd06163a6", size = 4804511, upload-time = "2026-11-11T11:27:07.177Z" },
-    { url = "https://files.pythonhosted.org/packages/00/7a/b37241d2ae432e95168adeb6eccd2ebf4cdac7286b21ff3a83b441cc647d/impit-0.15.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:2ce796907b305229c3cea5f34eeec7ff2ab2aead0d6579d35e1b35f21eb453c2", size = 5183806, upload-time = "2026-11-11T11:27:08.713Z" },
-    { url = "https://files.pythonhosted.org/packages/6e/07/b2fe08999b57f75163d0df37f73f3527ed6aa9b6ad9fd218127542052af8/impit-0.15.3-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:9fed3ee7644ffe4bd3170f42d5bd722846e93764d4b20966cba2123224d1a0a4", size = 4916059, upload-time = "2026-11-11T11:27:10.234Z" },
-    { url = "https://files.pythonhosted.org/packages/d3/d8/63643536e3c3b41973b023af0048ba8f5b182a92dd41a76d6f3a964d2bbd/impit-0.15.3-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:767a5d0dafacaf8171eae460e0625fe0728103b48e082ad5afe494b2d9efd36a", size = 5098088, upload-time = "2026-11-11T11:27:11.979Z" },
-    { url = "https://files.pythonhosted.org/packages/71/9a/6bd0763bd9eeb6a10cb07620b421b38cb72a91c024661b9593fc64cea417/impit-0.15.3-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:9cf6a5cd6f95def5ac15805a326655adfd70d014e640e05e7bf50798071d559a", size = 5408127, upload-time = "2026-11-11T11:27:13.865Z" },
-    { url = "https://files.pythonhosted.org/packages/69/67/92a3a0a0ceebf1e9e006805c300bbdf3f116b01f78b006834b0cc88656fc/impit-0.15.3-cp313-cp313-win_amd64.whl", hash = "sha256:b2ec21db7f1747f857e8750a0ff14b191f0b514672a916439f33f6eabf43d31a", size = 5019109, upload-time = "2026-11-11T11:27:15.736Z" },
+    { url = "https://files.pythonhosted.org/packages/2a/43/20bb016b7ac453db6e53adf3ab1ed25ae6ce3d62aa84df69cefc4b7b6b89/impit-0.15.4-cp313-cp313-macosx_10_12_x86_64.whl", hash = "sha256:6d3ded6e2abbbef991a64e31e6e4cf3dc66e9aca28d17ba2d8cadaa4afce0b3a", size = 5373838, upload-time = "2026-12-02T09:35:07.04Z" },
+    { url = "https://files.pythonhosted.org/packages/a8/80/081828abeb3109955b9f7a7b63c82afbab0c7d61a138f1de9eb096291e2f/impit-0.15.4-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:167c734bdcab98fb724c07b3fcca333c87fde38f5a93f0d038334f6fb093593d", size = 5132700, upload-time = "2026-12-02T09:35:08.711Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/e5/282ee6b80f03dfdc7a1a124b6e8b4b5a34b4ef53eea69bf5e97deeb917ed/impit-0.15.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:1b82958d6539cc497ada0386f9429db591eea5162d3588ed351bdfd1d58acdd5", size = 5510976, upload-time = "2026-12-02T09:35:10.493Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/0b/0f7eeaf79f53511f498670b2ecaeafd522c508fa4a262d881c6c884de3be/impit-0.15.4-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:c65206d44b76a7461b29b67f9a835b0107fcc1f0b17536135727b1400e2c84de", size = 5238743, upload-time = "2026-12-02T09:35:12.923Z" },
+    { url = "https://files.pythonhosted.org/packages/60/97/2a66d923b1b09091f96fb02e5fceac54332be513579a6aa4ccfca8fcdb8f/impit-0.15.4-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:a98f68e28876b6b81c4b6b6368f8a3f273320aa24f39536d1707d88765d2042e", size = 5420550, upload-time = "2026-12-02T09:35:14.64Z" },
+    { url = "https://files.pythonhosted.org/packages/25/61/9b370c4ed1cf1a3d27f45fabaad90275def516cbf1efa2c6a9ba6b1a525c/impit-0.15.4-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:53e06b6f4ef62ef34475d5e7f8e28729189875e7a9e8dd0deea1fc7f359cd715", size = 5734299, upload-time = "2026-12-02T09:35:16.359Z" },
+    { url = "https://files.pythonhosted.org/packages/e7/94/1a0cdd5fcfc6cd9851789b3da1a95e33cac8cee5edec3834fdcc9a402478/impit-0.15.4-cp313-cp313-win_amd64.whl", hash = "sha256:89318ff12c6af083a927a538f4d23660140a993fcd458db0f99c779c0c06a239", size = 5344150, upload-time = "2026-12-02T09:35:18.276Z" },
+    { url = "https://files.pythonhosted.org/packages/02/5d/9eca01ed55370aa6aafa49a5526246ec46cd60f08cd926c11499cf976bd3/impit-0.15.4-cp313-cp313-win_arm64.whl", hash = "sha256:aff5f5be97b102b23f999b7bd3e554e303fb9a6f5f9466d6be069b98d6815f26", size = 5285648, upload-time = "2026-12-02T09:35:20Z" },
 ]
 
 [[package]]
@@ -235,12 +236,12 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = ">=8.5.1" },
-    { name = "crawlee", extras = ["beautifulsoup"], specifier = ">=1.11.3" },
+    { name = "crawlee", extras = ["beautifulsoup"], specifier = ">=1.11.5" },
     { name = "czech-holidays", specifier = ">=1.0.0" },
     { name = "diskcache", specifier = ">=5.6.3" },
     { name = "emoji-country-flag", specifier = ">=2.1.0" },
     { name = "ics", specifier = ">=0.7.3" },
-    { name = "impit", specifier = ">=0.15.3" },
+    { name = "impit", specifier = ">=0.15.4" },
     { name = "pycountry", specifier = ">=26.2.16" },
     { name = "pydantic", specifier = ">=2.14.4" },
     { name = "tatsu", specifier = "==5.13.2" },
