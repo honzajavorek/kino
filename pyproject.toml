@@ -8,9 +8,9 @@ license = {text = "AGPL-3.0-only"}
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "click>=8.5.1",
-    "crawlee[beautifulsoup]>=1.11.5",
+    "crawlee[beautifulsoup]>=1.11.7",
     "czech-holidays>=1.0.0",
-    "diskcache>=5.6.3",
+    "diskcache>=5.6.4",
     "emoji-country-flag>=2.1.0",
     "ics>=0.7.3",
     "impit>=0.15.4",
@@ -23,7 +23,7 @@ dependencies = [
 dev = [
     "pytest>=9.2.0",
     "pytest-ruff>=0.5",
-    "ruff>=0.17.7",
+    "ruff>=0.17.8",
 ]
 
 [project.urls]
@@ -48,5 +48,5 @@ combine-as-imports = true
 lines-after-imports = 2
 
 [build-system]
-requires = ["uv_build>=0.13.14,<0.14.0"]
+requires = ["uv_build>=0.13.17,<0.14.0"]
 build-backend = "uv_build"
