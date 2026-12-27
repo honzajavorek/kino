@@ -89,7 +89,7 @@ wheels = [
 
 [[package]]
 name = "crawlee"
-version = "1.11.7"
+version = "1.11.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "async-timeout" },
@@ -105,9 +105,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "yarl" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/80/c6106a57735612cf999fcb03b31504cd9b8b6de87738df8bdacb5dff68ad/crawlee-1.11.7.tar.gz", hash = "sha256:74558075b71dc1b572e9c29a255cedc3b3cd047c0f47e97dc00064cbea200260", size = 419207, upload-time = "2026-12-16T11:27:33.095Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8c/ca/7fb453bb7bf12d5dffbe8a015e17dd26600bfa7c6dfb6910bd560b90c554/crawlee-1.11.9.tar.gz", hash = "sha256:c244ea6551dcff8c8f93baad02628b3eb09c22ee2e1f5833d1cbad2c1548aee9", size = 424097, upload-time = "2026-12-22T07:32:50.619Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/68/9a/2ec705b820ebcef176c54f5d23f87e642e90f6c29377de941fdfcd7728d1/crawlee-1.11.7-py3-none-any.whl", hash = "sha256:200ffdf1efe3b0769c9084364e21644a6c32d40ebb487080c1b046f748594b83", size = 482889, upload-time = "2026-12-16T11:27:31.513Z" },
+    { url = "https://files.pythonhosted.org/packages/d3/ba/d32c01fa5f55c334996900a4457977e4f4f7ff017e8e3ce946cab7699d8c/crawlee-1.11.9-py3-none-any.whl", hash = "sha256:a624cb11095b9d8ae1a96cd0d361aef0039962a847f44e768b01ccbae8f9acb9", size = 486467, upload-time = "2026-12-22T07:32:48.916Z" },
 ]
 
 [package.optional-dependencies]
@@ -236,7 +236,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = ">=8.5.1" },
-    { name = "crawlee", extras = ["beautifulsoup"], specifier = ">=1.11.7" },
+    { name = "crawlee", extras = ["beautifulsoup"], specifier = ">=1.11.9" },
     { name = "czech-holidays", specifier = ">=1.0.0" },
     { name = "diskcache", specifier = ">=5.6.4" },
     { name = "emoji-country-flag", specifier = ">=2.1.0" },
